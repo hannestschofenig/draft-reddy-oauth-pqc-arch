@@ -2,7 +2,7 @@
 title: "Architectural Considerations for Post-Quantum Authentication in OAuth, OpenID Connect, and Workload Identity"
 abbrev: "PQ Authentication Architecture"
 category: info
-docname: draft-reddy-oauth-pqc-arch-00
+docname: draft-reddy-oauth-pqc-arch-latest
 submissiontype: IETF
 ipr: trust200902
 v: 3
